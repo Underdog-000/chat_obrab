@@ -59,7 +59,7 @@ function send_the_order($post, $api)
     $_SESSION['client_name']  = $post['name'];
     $_SESSION['client_phone'] = $post['phone'];
 
-    // простой редирект на /confirm/confirm.php
+    
     // если хочешь передавать track_id на спасибо:
     // $thankyou = 'confirm/confirm.php?track_id=' . urlencode($params['track_id']);
     $thankyou = 'confirm.php';
